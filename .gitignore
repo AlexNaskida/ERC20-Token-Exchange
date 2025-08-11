@@ -1,0 +1,17 @@
+/smartcontracts/out/
+/smartcontracts/cache/
+/smartcontracts/lib/
+/smartcontracts/node_modules
+
+# Ignore frontend dependencies and build outputs
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.next/
+/frontend/.vite/
+
+# Ignore environment files (frontend)
+/frontend/.env.local
+/frontend/.env.*.local
+
+
+.vite
